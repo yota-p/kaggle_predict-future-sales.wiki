@@ -1,6 +1,10 @@
+### TODO
+- 
+
 ### 20201123
 リポジトリ作成。最終課題が出てから3週間近く放置して来たが今日から頑張る。
 kaggle_ieee-fraud-detectionのときはリポジトリの構成にこだわりすぎて疲れてしまったので、今回はシンプルに行く。
+'Fast & Dirty is always better'
 
 ひとまず実験はkaggle notebookで行い、作ったutilや実験結果をGitHubで行ってみる。
 実験と成果物には3桁の通番を与え、このコンペ内で一意となるよう管理する。
@@ -10,5 +14,12 @@ kaggle_ieee-fraud-detectionのときはリポジトリの構成にこだわり�
 
 - nb001
   - Baselineの構築を試みる。
-  - Courseraでとっかかりとしておすすめされていた, Ranbom Forestを使ってみる。
-  - 素のパラメータでDEBUG実行すると過学習していたので、```rf = RandomForestRegressor(max_depth=15)```にしてtrain/validateが同じくらいになるように調整してcommit。
+  - Courseraでとっかかりとしておすすめされていた, Random Forestを使ってみる。
+  - 素のパラメータでNB実行すると過学習していたので, ```rf = RandomForestRegressor(max_depth=15)```にしてtrain/validateが同じくらいになるように調整してcommit。
+  - train: 1.531, CV: 4.914, LB: 2.08647. sample_submission.csvより低い..
+  - 何かが根本的に間違っているようだが、よくわからない。nb001は捨てる。
+
+- nb002
+  - Public kernelからスコアがいいものをFork & commit. 0.93240
+  - https://www.kaggle.com/dimonrtm/first-look-on-data
+  - ここをベースラインとする！
