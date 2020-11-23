@@ -23,3 +23,6 @@ kaggle_ieee-fraud-detectionのときはリポジトリの構成にこだわり�
   - Public kernelからスコアがいいものをFork & commit. 0.93240
   - https://www.kaggle.com/dimonrtm/first-look-on-data
   - ここをベースラインとする！
+
+- コメントを日本語で書くようにしたら見やすくなった。今まで英語のコメントにこだわっていたが、ぱっと見で理解できる方がよい。
+- 他人のコードを整理していたらだんだん構造がわかってきた。trainに対し、色々なfeatureを作ってはmergeしていくだけなのでうまく整理できそう。
