@@ -1,8 +1,9 @@
 ### TODO
 - CV方法決める
+- 複数モデル試す
 
 ### 20201125
-[Artgorのutil](https://www.kaggle.com/artgor/artgor-utils): 便利そう. 
+[Artgorのutil](https://www.kaggle.com/artgor/artgor-utils): 色々と入っていて使い勝手が良さそう. 
 
 - nb003
   - nb002を整理. 
