@@ -1,6 +1,8 @@
 ### TODO
 
 ### 20201125
+[Artgorのutil](https://www.kaggle.com/artgor/artgor-utils)
+
 - nb003
   - nb002を整理. 
   - LableEncoderについて, デバッグ実行時にtrainが少ないためunseen labelが発生する可能性あり. 対応できるように機能追加した. 
