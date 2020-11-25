@@ -1,7 +1,8 @@
 ### TODO
+- CV方法決める
 
 ### 20201125
-[Artgorのutil](https://www.kaggle.com/artgor/artgor-utils)
+[Artgorのutil](https://www.kaggle.com/artgor/artgor-utils): 便利そう. 
 
 - nb003
   - nb002を整理. 
